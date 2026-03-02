@@ -1,0 +1,31 @@
+/*
+  main.css - 全局样式
+  
+  引入 Vue 项目初始化时自带的 base.css，
+  然后覆盖掉不需要的默认样式。
+  
+  因为我们现在使用 Vue Router 管理多个页面，
+  每个页面（Login.vue, FaceMonitor.vue 等）都有自己的 scoped 样式，
+  所以这里只需要最基础的全局重置。
+*/
+
+/* 引入基础样式（CSS 变量等） */
+@import './base.css';
+
+/* 
+  重置 #app 容器的默认样式
+  Vue 脚手架生成的 main.css 原来有 max-width 和 grid 布局，
+  这些会影响我们的页面，需要清除。
+*/
+#app {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+}
+
+/* 确保 body 没有默认边距 */
+body {
+  margin: 0;
+  padding: 0;
+}

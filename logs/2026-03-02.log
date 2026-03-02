@@ -1,0 +1,4 @@
+{"time": "2026-03-02 20:42:50", "type": "user_login", "detail": "用户登录: hu"}
+{"time": "2026-03-02 20:43:49", "type": "register_face", "detail": "拍照录入: h'h"}
+{"time": "2026-03-02 20:44:04", "type": "recognize", "detail": "识别到: h'h"}
+{"time": "2026-03-02 20:44:19", "type": "delete_face", "detail": "删除人脸: h'h"}

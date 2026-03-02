@@ -1,0 +1,11 @@
+{"time": "2026-02-19 22:30:10", "type": "user_register", "detail": "新用户注册: test"}
+{"time": "2026-02-19 22:30:15", "type": "user_login", "detail": "用户登录: test"}
+{"time": "2026-02-19 22:34:14", "type": "user_login", "detail": "用户登录: hu"}
+{"time": "2026-02-19 22:37:25", "type": "recognize", "detail": "识别到: hu"}
+{"time": "2026-02-19 22:37:36", "type": "recognize", "detail": "识别到: hu"}
+{"time": "2026-02-19 22:39:21", "type": "recognize", "detail": "识别到: hu"}
+{"time": "2026-02-19 22:39:31", "type": "recognize", "detail": "识别到: hu"}
+{"time": "2026-02-19 22:39:38", "type": "recognize", "detail": "识别到: Unknown"}
+{"time": "2026-02-19 22:39:41", "type": "recognize", "detail": "识别到: hu"}
+{"time": "2026-02-19 22:39:48", "type": "recognize", "detail": "识别到: Unknown"}
+{"time": "2026-02-19 22:40:06", "type": "user_login", "detail": "用户登录: hu1"}

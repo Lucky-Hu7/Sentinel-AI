@@ -1,0 +1,28 @@
+# 1. 绝对机密 (密码文件)
+.env
+
+# 2. 数据库数据 (这是 Docker 生成的，很大且不需要上传)
+mysql_data/
+
+# 3. Python 缓存和虚拟环境
+__pycache__/
+*.pyc
+venv/
+.conda/
+
+# 4. 前端依赖和打包文件
+node_modules/
+dist/
+npm-debug.log
+
+# 5. IDE 配置文件
+.vscode/
+.idea/
+.DS_Store
+
+# 6. 人脸数据 (看你想不想上传，通常不传图片，只传代码)
+faces/
+*.jpg
+*.png
+# 如果你想保留 me.jpg 作为示例，可以在这里排除
+#!me.jpg

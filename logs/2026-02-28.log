@@ -1,0 +1,7 @@
+{"time": "2026-02-28 22:22:40", "type": "user_login", "detail": "用户登录: hu"}
+{"time": "2026-02-28 22:22:53", "type": "recognize", "detail": "识别到: hu"}
+{"time": "2026-02-28 22:32:21", "type": "register_face", "detail": "拍照录入: hu1"}
+{"time": "2026-02-28 22:32:24", "type": "recognize", "detail": "识别到: hu1"}
+{"time": "2026-02-28 22:33:07", "type": "user_register", "detail": "新用户注册: hu"}
+{"time": "2026-02-28 22:33:10", "type": "user_login", "detail": "用户登录: hu"}
+{"time": "2026-02-28 22:33:57", "type": "delete_face", "detail": "删除人脸: hu1"}
